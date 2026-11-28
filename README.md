@@ -15,7 +15,7 @@
 | 목적 | 플랫폼의 기획 의도, 핵심 기능, UI/UX 프로토타입을 시각적으로 홍보하고 프로젝트 완성도를 증명 |
 | 형태 | 프레임워크 없는 정적 웹사이트 (HTML5 / CSS3 / Vanilla JavaScript) |
 | 배포 | GitHub Pages |
-| 작성자 | 오일선 / 인공지능 학과 / [@sunny5963](https://github.com/sunny5963) |
+| 작성자 | 오일선 / 인공지능 학과 / [Trips4U](https://github.com/trips4u) |
 
 ## 2. 기획 배경
 
