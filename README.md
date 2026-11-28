@@ -3,7 +3,7 @@
 > **종이 일정표를 넘어, 나만의 스마트한 일본 여행으로.**
 > 아날로그 방식의 일본 여행 패키지를 디지털로 다시 설계하는 플랫폼 소개 포트폴리오입니다.
 
-🔗 **배포 주소:** https://sunny5963.github.io/github.io/
+🔗 **배포 주소:** https://trips4u.github.io/
 
 ---
 
@@ -80,8 +80,8 @@
 별도 설치 없이 `index.html`을 브라우저에서 열면 됩니다.
 
 ```bash
-git clone https://github.com/sunny5963/github.io.git
-cd github.io
+git clone https://github.com/Trips4U/trips4u.github.io.git
+cd trips4u.github.io
 # index.html 을 브라우저로 열기
 ```
 
@@ -91,7 +91,7 @@ cd github.io
 2. GitHub 저장소의 **Settings → Pages**로 이동합니다.
 3. **Source**를 `Deploy from a branch`로 선택하고, Branch를 `main` / `/ (root)`로 지정한 뒤 **Save**를 누릅니다.
 4. 1~3분 뒤 상단에 표시되는 주소로 접속합니다.
-   - 배포 주소: https://sunny5963.github.io/github.io/
+   - 배포 주소: https://trips4u.github.io/
 5. 배포 상태는 **Actions** 탭의 `pages build and deployment`에서 확인할 수 있습니다.
 
 ## 9. Git 관리 전략
