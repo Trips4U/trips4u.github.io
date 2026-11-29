@@ -4,10 +4,11 @@
 > 아날로그 방식의 일본 여행 패키지를 디지털로 다시 설계하는 플랫폼 소개 포트폴리오입니다.
 
 🔗 **배포 주소:** https://trips4u.github.io/
-<br>
+<br><br>
 ![Portfolio](https://img.shields.io/badge/Type-Portfolio-1D3557?style=flat-square)
 ![Theme](https://img.shields.io/badge/Theme-Japan%20Travel-E63946?style=flat-square)
 ![Status](https://img.shields.io/badge/Status-In%20Progress-2A9D8F?style=flat-square)
+[![Discord](https://img.shields.io/badge/Discord-Join%20Us-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.gg/초대코드)
 ---
 
 ## 1. 프로젝트 개요
