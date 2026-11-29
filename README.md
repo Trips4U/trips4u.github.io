@@ -131,6 +131,11 @@ cd trips4u.github.io
 ## 10. 라이선스 및 안내
 
 본 저장소는 학습용 포트폴리오 프로젝트입니다. \
-소개된 서비스는 실제로 운영되지 않는 가상의 플랫폼이며, 데모에 사용된 모든 가격과 일정은 예시입니다.
-
+소개된 서비스는 실제로 운영되지 않는 가상의 플랫폼이며, 데모에 사용된 모든 가격과 일정은 예시입니다. 
+<br><br>
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-222222?style=for-the-badge&logo=githubpages&logoColor=white)
+<br>
 © 2026 Trips4U. All rights reserved.
