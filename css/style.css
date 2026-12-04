@@ -487,7 +487,7 @@ select {
   width: 100%;
   aspect-ratio: 5 / 5;               /* 이미지 비율에 맞게 조정 */
   border-radius: 12%;
-  background: url("../Images/Concept Image.png") center / contain no-repeat;
+  background: url("../images/concept-image.png") center / contain no-repeat;
   animation: float 8s ease-in-out infinite;
 }
 .kanji {
