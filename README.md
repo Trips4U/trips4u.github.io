@@ -8,7 +8,7 @@
 ![Portfolio](https://img.shields.io/badge/Type-Portfolio-1D3557?style=flat-square)
 ![Theme](https://img.shields.io/badge/Theme-Japan%20Travel-E63946?style=flat-square)
 ![Status](https://img.shields.io/badge/Status-In%20Progress-2A9D8F?style=flat-square)
-[![Discord](https://img.shields.io/badge/Discord-Join%20Us-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.gg/초대코드)
+[![Discord](https://img.shields.io/badge/Discord-Join%20Us-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.gg/aFPejBFM)
 ---
 
 ## 1. 프로젝트 개요
