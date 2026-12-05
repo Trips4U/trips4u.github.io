@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Trips4U | 차세대 디지털 일본 여행 플랫폼</title>
+  <meta name="description" content="종이 일정표와 획일화된 단체 관광을 넘어, 취향에 맞춘 일정과 투명한 경비를 제공하는 차세대 디지털 일본 여행 플랫폼 소개 포트폴리오입니다.">
+  <meta name="keywords" content="trip, tour, japan">
+  <meta name="theme-color" content="#1D3557">
+  <link rel="icon" type="image/png" sizes="512x512" href="./images/favicon.png?v=2">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+JP:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script>document.documentElement.classList.add('js');</script>
+  <script src="js/script.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">본문 바로가기</a>
+
+  <!-- ===== Header & Navigation ===== -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+        <a class="logo" href="#">
+       <svg class="logo-mark" viewBox="0 0 48 48" aria-hidden="true">
+  	  <!-- 바깥 궤도 링 -->
+  	  <circle class="ring" cx="24" cy="24" r="21" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="4 5" stroke-linecap="round"/>
+   	 <!-- 안쪽 링 -->
+   	 <circle cx="24" cy="24" r="15" fill="none" stroke="currentColor" stroke-width="1.5" opacity="0.35"/>
+   	 <!-- 4방향 틱 -->
+   	 <path d="M24 3v4M24 41v4M3 24h4M41 24h4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+   	 <!-- 바늘 -->
+   	 <g class="needle">
+      <path d="M24 10l5.5 14H18.5z" fill="var(--red)"/>
+      <path d="M24 38l-5.5-14h11z" fill="currentColor" opacity="0.5"/>
+    </g>
+    <!-- 중심점 -->
+    <circle cx="24" cy="24" r="2.5" fill="#fff" stroke="currentColor" stroke-width="1.5"/>
+  </svg>
+        <span class="logo-text">Trips4U</span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" type="button"
+              aria-expanded="false" aria-controls="siteNav" aria-label="메뉴 열기">
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+
+      <nav class="site-nav" id="siteNav" aria-label="주요 메뉴">
+        <ul>
+          <li><a href="#hero">소개</a></li>
+          <li><a href="#compare">비교</a></li>
+          <li><a href="#demo">체험</a></li>
+          <li><a href="#tech">기술·협업</a></li>
+        </ul>
+        <a class="btn btn-primary btn-sm nav-cta" href="#demo">일정 체험하기</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ===== Hero Section ===== -->
+    <section class="hero" id="hero" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Digital Japan Travel Platform</p>
+          <h1 id="hero-title">종이 일정표를 넘어,<br>나만의 <span class="accent">스마트한</span> <br>일본 여행으로</h1>
+          <p class="lead">
+            획일화된 단체 관광과 알 수 없는 옵션 비용 대신, 내 취향에 맞춘 일정과
+            투명한 경비를 한 화면에서 확인하세요. Trips4U는 일본 여행 패키지를
+            디지털로 다시 설계합니다.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#demo">맞춤 일정 체험하기</a>
+            <a class="btn btn-ghost" href="#compare">기획 의도 보기</a>
+          </div>
+
+          <ul class="shift-list" aria-label="아날로그에서 디지털로의 전환 가치">
+            <li>
+              <span class="from">종이 일정표</span>
+              <span class="arrow" aria-hidden="true">→</span>
+              <span class="to">실시간 스마트 일정</span>
+            </li>
+            <li>
+              <span class="from">획일화된 단체 코스</span>
+              <span class="arrow" aria-hidden="true">→</span>
+              <span class="to">취향 기반 맞춤 큐레이션</span>
+            </li>
+            <li>
+              <span class="from">불투명한 옵션 비용</span>
+              <span class="arrow" aria-hidden="true">→</span>
+              <span class="to">항목별 투명한 경비</span>
+            </li>
+          </ul>
+        </div>
+        <div class="hero-visual" aria-hidden="true">
+         <div class="concept"></div>
+
+	<!-- ===== Device & Device head ===== -->
+          <div class="device">
+           <div class="device-head"> 
+              <span>Day 2 · 교토</span>
+              <span class="pill">맞춤 일정</span>
+            </div>
+            <ul class="device-list">
+              <li>
+                <time>09:00</time>
+                <div><strong>후시미 이나리 신사</strong><small>혼잡도 낮은 시간대 추천</small></div>
+                <em>무료</em>
+              </li>
+              <li>
+                <time>12:30</time>
+                <div><strong>니시키 시장 먹거리</strong><small>영업시간 실시간 확인</small></div>
+                <em>25,000원</em>
+              </li>
+              <li>
+                <time>16:00</time>
+                <div><strong>기온 거리 산책</strong><small>날씨에 따라 대체 코스 제안</small></div>
+                <em>8,000원</em>
+              </li>
+            </ul>
+            <div class="device-foot">
+              <span>오늘의 예상 경비</span>
+              <strong>33,000원</strong>
+            </div>
+          </div>
+ 	</div>
+      </div>
+    </section>
+
+    <!-- ===== Problem & Solution ===== -->
+    <section class="section" id="compare" aria-labelledby="compare-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">Problem &amp; Solution</p>
+          <h2 id="compare-title">익숙했던 여행 방식의 한계, 디지털로 풀어냅니다</h2>
+          <p class="section-desc">
+            기존 일본 여행 패키지가 가진 네 가지 불편함과, Trips4U가 제안하는 해결책을 나란히 비교했습니다.
+          </p>
+        </header>
+
+        <div class="compare-list">
+          <article class="compare-item reveal">
+            <h3 class="compare-topic"><span class="num">01</span>일정 관리</h3>
+            <div class="compare-pair">
+              <div class="card card-problem">
+                <span class="tag tag-analog">Analog</span>
+                <h4>한 번 인쇄되면 끝, 바뀌지 않는 일정</h4>
+                <p>종이 일정표는 비, 휴무, 혼잡 같은 변수에 대응하기 어렵고, 수정이 필요하면 가이드에게 의존해야 합니다.</p>
+              </div>
+              <div class="compare-arrow" aria-hidden="true"></div>
+              <div class="card card-solution">
+                <span class="tag tag-digital">Digital</span>
+                <h4>실시간으로 바뀌는 디지털 일정</h4>
+                <p>날씨, 영업시간, 혼잡도에 맞춰 동선을 다시 구성하고, 변경된 내용은 일정 카드에 바로 반영됩니다.</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="compare-item reveal">
+            <h3 class="compare-topic"><span class="num">02</span>여행 방식</h3>
+            <div class="compare-pair">
+              <div class="card card-problem">
+                <span class="tag tag-analog">Analog</span>
+                <h4>모두에게 똑같은 코스</h4>
+                <p>단체 관광은 이동 시간과 쇼핑 일정이 고정되어 있어 개인의 취향과 여행 속도를 반영하기 어렵습니다.</p>
+              </div>
+              <div class="compare-arrow" aria-hidden="true"></div>
+              <div class="card card-solution">
+                <span class="tag tag-digital">Digital</span>
+                <h4>취향으로 조립하는 나만의 코스</h4>
+                <p>도시와 여행 스타일(미식, 문화/역사, 자유/쇼핑)을 고르면 맞춤형 일정 카드가 즉시 구성됩니다.</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="compare-item reveal">
+            <h3 class="compare-topic"><span class="num">03</span>비용</h3>
+            <div class="compare-pair">
+              <div class="card card-problem">
+                <span class="tag tag-analog">Analog</span>
+                <h4>현지에서 드러나는 옵션 비용</h4>
+                <p>패키지 가격에 보이지 않던 선택 관광, 팁, 쇼핑 일정이 현지에서 추가되어 최종 경비를 예측하기 어렵습니다.</p>
+              </div>
+              <div class="compare-arrow" aria-hidden="true"></div>
+              <div class="card card-solution">
+                <span class="tag tag-digital">Digital</span>
+                <h4>항목별로 투명한 예상 경비</h4>
+                <p>항공, 숙박, 식비, 교통, 액티비티를 분리해 보여주고, 선택을 바꾸면 합계가 바로 다시 계산됩니다.</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="compare-item reveal">
+            <h3 class="compare-topic"><span class="num">04</span>현지 대응</h3>
+            <div class="compare-pair">
+              <div class="card card-problem">
+                <span class="tag tag-analog">Analog</span>
+                <h4>제한적인 현지 정보 접근</h4>
+                <p>가이드 설명과 인쇄물에 의존하다 보니 길 찾기, 영업시간 확인, 대체 장소 탐색이 번거롭습니다.</p>
+              </div>
+              <div class="compare-arrow" aria-hidden="true"></div>
+              <div class="card card-solution">
+                <span class="tag tag-digital">Digital</span>
+                <h4>한 화면에서 위치·시간·예약 확인</h4>
+                <p>일정 카드에서 위치, 소요 시간, 예약 상태를 함께 확인하고, 상황에 맞는 대안 장소를 추천받습니다.</p>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Interactive Demo ===== -->
+    <section class="section section-tint" id="demo" aria-labelledby="demo-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">Interactive Demo</p>
+          <h2 id="demo-title">도시와 스타일만 고르면, 일정이 완성됩니다</h2>
+          <p class="section-desc">
+            아래 조건을 바꿔 보세요. 일정 카드와 예상 경비가 바로 다시 계산됩니다.
+            (표시된 장소와 금액은 데모용 예시 데이터입니다.)
+          </p>
+        </header>
+
+        <form class="demo-controls card reveal" id="demoForm" aria-label="일정 조건 선택">
+          <fieldset class="field field-city">
+            <legend>1. 여행 도시</legend>
+            <div class="chip-group">
+              <div class="chip">
+                <input type="radio" id="city-tokyo" name="city" value="tokyo" checked>
+                <label for="city-tokyo"><span class="chip-title">도쿄</span><span class="chip-sub">Tokyo</span></label>
+              </div>
+              <div class="chip">
+                <input type="radio" id="city-osaka" name="city" value="osaka">
+                <label for="city-osaka"><span class="chip-title">오사카</span><span class="chip-sub">Osaka</span></label>
+              </div>
+              <div class="chip">
+                <input type="radio" id="city-kyoto" name="city" value="kyoto">
+                <label for="city-kyoto"><span class="chip-title">교토</span><span class="chip-sub">Kyoto</span></label>
+              </div>
+              <div class="chip">
+                <input type="radio" id="city-hokkaido" name="city" value="hokkaido">
+                <label for="city-hokkaido"><span class="chip-title">홋카이도</span><span class="chip-sub">Hokkaido</span></label>
+              </div>
+            </div>
+          </fieldset>
+
+          <fieldset class="field field-style">
+            <legend>2. 여행 스타일</legend>
+            <div class="chip-group">
+              <div class="chip">
+                <input type="radio" id="style-food" name="style" value="food" checked>
+                <label for="style-food"><span class="chip-title">미식</span><span class="chip-sub">Gourmet</span></label>
+              </div>
+              <div class="chip">
+                <input type="radio" id="style-culture" name="style" value="culture">
+                <label for="style-culture"><span class="chip-title">문화/역사</span><span class="chip-sub">Culture</span></label>
+              </div>
+              <div class="chip">
+                <input type="radio" id="style-free" name="style" value="free">
+                <label for="style-free"><span class="chip-title">자유/쇼핑</span><span class="chip-sub">Free</span></label>
+              </div>
+            </div>
+          </fieldset>
+
+          <div class="field field-options">
+            <div class="select-field">
+              <label for="days">여행 기간</label>
+              <select id="days" name="days">
+                <option value="2">1박 2일</option>
+                <option value="3" selected>2박 3일</option>
+                <option value="4">3박 4일</option>
+              </select>
+            </div>
+            <div class="select-field">
+              <label for="people">인원</label>
+              <select id="people" name="people">
+                <option value="1">1명</option>
+                <option value="2" selected>2명</option>
+                <option value="3">3명</option>
+                <option value="4">4명</option>
+              </select>
+            </div>
+          </div>
+        </form>
+
+        <div class="result-head">
+          <h3 id="resultTitle">도쿄 · 미식 2박 3일</h3>
+          <p id="resultMeta" class="result-meta"></p>
+        </div>
+        <p class="sr-only" id="liveStatus" role="status"></p>
+
+        <div class="demo-grid">
+          <div class="itinerary" id="itinerary"></div>
+
+          <aside class="summary card" aria-labelledby="summary-title">
+            <h3 class="summary-title" id="summary-title">예상 경비</h3>
+            <p class="summary-label"><span id="peopleLabel">2</span>명 기준 총액</p>
+            <p class="summary-total" id="totalCost" data-value="0">0원</p>
+            <p class="summary-per">1인당 약 <strong id="perPerson" data-value="0">0원</strong></p>
+            <ul class="breakdown" id="breakdown"></ul>
+            <p class="summary-note">
+              항공권은 왕복 기준, 숙박은 2인 1실 기준의 가정 값입니다. 실제 요금과 다를 수 있습니다.
+            </p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Tech & Workflow ===== -->
+    <section class="section" id="tech" aria-labelledby="tech-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">Tech &amp; Workflow</p>
+          <h2 id="tech-title">가볍게 만들고, 체계적으로 협업합니다</h2>
+          <p class="section-desc">
+            프레임워크 없이 웹 표준 기술만으로 구현했고, GitHub의 Issues와 Pull Requests로 작업 흐름을 관리합니다.
+          </p>
+        </header>
+
+        <h3 class="sub-title reveal">기술 스택</h3>
+        <div class="tech-grid">
+          <article class="card tech-card reveal">
+            <span class="tech-badge" aria-hidden="true">H5</span>
+            <h4>HTML5</h4>
+            <p>시맨틱 태그와 ARIA 속성으로 구조와 접근성을 함께 챙깁니다.</p>
+          </article>
+          <article class="card tech-card reveal">
+            <span class="tech-badge" aria-hidden="true">C3</span>
+            <h4>CSS3</h4>
+            <p>CSS 변수, Grid, Flexbox로 반응형 레이아웃과 호버 애니메이션을 구현합니다.</p>
+          </article>
+          <article class="card tech-card reveal">
+            <span class="tech-badge" aria-hidden="true">JS</span>
+            <h4>Vanilla JavaScript</h4>
+            <p>필터링, 경비 계산, 동적 렌더링, 스크롤 효과를 순수 JS로 작성했습니다.</p>
+          </article>
+          <article class="card tech-card reveal">
+            <span class="tech-badge" aria-hidden="true">Git</span>
+            <h4>Git</h4>
+            <p>기능별 브랜치와 커밋 컨벤션으로 변경 이력을 읽기 쉽게 남깁니다.</p>
+          </article>
+          <article class="card tech-card reveal">
+            <span class="tech-badge" aria-hidden="true">GH</span>
+            <h4>GitHub</h4>
+            <p>Issues로 할 일을 기록하고 Pull Requests로 리뷰와 병합을 진행합니다.</p>
+          </article>
+          <article class="card tech-card reveal">
+            <span class="tech-badge" aria-hidden="true">Pg</span>
+            <h4>GitHub Pages</h4>
+            <p>main 브랜치에 병합하면 정적 사이트가 자동으로 배포됩니다.</p>
+          </article>
+        </div>
+
+        <h3 class="sub-title reveal">GitHub 협업 · 버전 관리 프로세스</h3>
+        <ol class="steps">
+          <li class="step reveal">
+            <span class="step-num" aria-hidden="true">1</span>
+            <h4>Issue 등록</h4>
+            <p>기능과 버그를 Issue로 기록하고 라벨(feature, bug, docs)을 붙입니다.</p>
+          </li>
+          <li class="step reveal">
+            <span class="step-num" aria-hidden="true">2</span>
+            <h4>브랜치 생성</h4>
+            <p>main에서 feature/기능명 브랜치를 만들어 독립적으로 작업합니다.</p>
+          </li>
+          <li class="step reveal">
+            <span class="step-num" aria-hidden="true">3</span>
+            <h4>커밋 &amp; Push</h4>
+            <p>의미 있는 단위로 커밋하고 원격 저장소에 올립니다.</p>
+          </li>
+          <li class="step reveal">
+            <span class="step-num" aria-hidden="true">4</span>
+            <h4>Pull Request</h4>
+            <p>관련 Issue를 연결하고 리뷰 의견을 반영합니다.</p>
+          </li>
+          <li class="step reveal">
+            <span class="step-num" aria-hidden="true">5</span>
+            <h4>병합 &amp; 배포</h4>
+            <p>main에 병합되면 GitHub Pages가 최신 사이트를 배포합니다.</p>
+          </li>
+        </ol>
+
+        <div class="terminal reveal" role="group" aria-label="Git 작업 예시 명령어">
+          <p class="terminal-title">Git 작업 예시</p>
+<pre><code><span class="prompt">$</span> git switch -c feature/demo-filter
+<span class="prompt">$</span> git add .
+<span class="prompt">$</span> git commit -m "feat: 도시/스타일 필터 기능 추가"
+<span class="prompt">$</span> git push origin feature/demo-filter
+<span class="comment"># GitHub에서 Pull Request 생성 → 리뷰 → main 병합</span></code></pre>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== Footer ===== -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+          <a class="logo logo-light" href="#">
+  		<svg class="logo-mark" viewBox="0 0 48 48" aria-hidden="true">
+		  <!-- 흰색 배경 (추가) -->
+  		<circle cx="24" cy="24" r="23" fill="#fff"/>
+    		<!-- 바깥 궤도 링 -->
+   		 <circle class="ring" cx="24" cy="24" r="21" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="4 5" stroke-linecap="round"/>
+    		<!-- 안쪽 링 -->
+    		<circle cx="24" cy="24" r="15" fill="none" stroke="currentColor" stroke-width="1.5" opacity="0.35"/>
+    		<!-- 4방향 틱 -->
+    		<path d="M24 3v4M24 41v4M3 24h4M41 24h4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+    		<!-- 바늘 -->
+   		 <g class="needle">
+      		 <path d="M24 10l5.5 14H18.5z" fill="var(--red)"/>
+     		 <path d="M24 38l-5.5-14h11z" fill="currentColor" opacity="0.5"/>
+    		</g>
+ 	 	</svg>
+	 <span class="logo-text">Trips4U</span>
+	</a>
+        <p>아날로그 일본 여행 패키지를 디지털로 다시 설계하는 플랫폼 소개 포트폴리오입니다.</p>
+      </div>
+
+      <div>
+        <h2 class="footer-title">작성자 정보</h2>
+        <ul class="footer-list">
+          <li>이름: 오일선</li>
+          <li>학과: 인공지능</li>
+          <li>Discord: <a href="https://discord.gg/aFPejBFM" target="_blank" rel="noopener noreferrer">일본에서 놀자!</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h2 class="footer-title">바로가기</h2>
+        <ul class="footer-list">
+          <li><a href="https://github.com/Trips4U/trips4u.github.io" target="_blank" rel="noopener noreferrer">GitHub 리포지토리</a></li>
+          <li><a href="#demo">인터랙티브 데모</a></li>
+          <li><a href="#top">맨 위로</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="copyright">&copy; <span id="year">2026</span> sunny5963. This is a student portfolio project. All rights reserved.</p>
+  </footer>
+</body>
+</html>
